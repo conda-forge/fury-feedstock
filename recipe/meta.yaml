@@ -1,5 +1,5 @@
 {% set name = "fury" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: fc31091ba32f9877d1a3937e602a760d8b9ce0437ddb2ebe8aa777ccd2f301d5
+  sha256: 5267b0d6f8070fa7e6113e1fd61013c03cef3a4b5558cbcf70712372e694bc58
 
 build:
   noarch: python
